@@ -16,7 +16,7 @@ table{
 th{
     background:rgb(0, 0, 0);
     border: 2px red;
-    width: 30%;
+    width: 28%;
     height: 50px;
     color: white;
     font-weight: bolder;
@@ -24,7 +24,7 @@ th{
 td{
    
     border: 2px red;
-    width: 30%;
+    width: 28%;
     height: 50px;
     text-align: center;
     border: 1px solid black;
@@ -60,4 +60,24 @@ tr:hover{
     font-size: large;
     transition: 0.8s;
 
+}
+
+.changebutton{
+    width: 100px;
+    background-color: orange;
+    height: 30px;
+    margin-top: 20PX;
+   
+  
+
+}
+.pagefunction{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.changebutton:hover{
+    background-color: rgba(136, 255, 0, 0.839);
+    color: black;
 }
