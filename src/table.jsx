@@ -26,7 +26,7 @@ function Box({ Data }) {
                         <td>{data.NAME}</td>
                         <td>{data.Phone}</td>
                         <td>{data.email}</td>
-                        <td><button
+                        <td><button style={{ fontSize:"100%" }}
                             onClick={async () => {
                                 await new Promise(res => setTimeout(res, 1000));
                                 setUserdata(
